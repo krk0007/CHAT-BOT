@@ -1,10 +1,15 @@
-Python 3.13.5
-ffmpeg version 8.1.1
-ollama version is 0.30.8
-Flask Version: 3.1.3
-Faster-whisper Version: 1.2.1
-gTTS Version: 2.5.4
-Arduino ide version 2.3.10
+## Software Versions
+
+| Software | Version |
+|-----------|---------|
+| Python | 3.13.5 |
+| FFmpeg | 8.1.1 |
+| Ollama | 0.30.8 |
+| Flask | 3.1.3 |
+| Faster-Whisper | 1.2.1 |
+| gTTS | 2.5.4 |
+| Arduino IDE | 2.3.10 |
+| ESP32 Arduino Core | 3.3.10 |
 ------------------------------------
 USE CASE OF PINS
 
